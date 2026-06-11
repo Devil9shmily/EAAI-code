@@ -1,8 +1,9 @@
-# Attention-Enhanced Spatio-Temporal Graph Learning for UAV-Based Accident Detection
+# Toward Embodied Traffic Intelligence: Modeling the Evolution of Vehicle Interactions for UAV-Based Traffic Accident Detection
 
-Research implementation for **"Toward Embodied Traffic Intelligence: Attention Enhanced Spatio-Temporal Graph Learning for UAV Based Accident Detection"**.
+Research implementation for the manuscript **"Toward Embodied Traffic Intelligence: Modeling the Evolution of Vehicle Interactions for UAV-Based Traffic Accident Detection"**.
 
-This repository implements a dynamic graph attention spatio-temporal learning framework for traffic accident detection from UAV and surveillance videos. The method represents tracked vehicles as a time-evolving graph, models their interaction patterns with spatio-temporal graph learning, and uses spatial and temporal attention to focus on accident-relevant vehicles and moments.
+This repository implements an attention-enhanced dynamic spatio-temporal graph learning framework for traffic accident detection from UAV and surveillance videos. The method represents tracked vehicles as a time-evolving graph, models their interaction patterns with spatio-temporal graph convolutional learning, and uses spatial and temporal attention to focus on accident-relevant vehicles and moments.
+
 
 ## Highlights
 
@@ -10,7 +11,7 @@ This repository implements a dynamic graph attention spatio-temporal learning fr
 - Progressive ST-GCN backbone with temporal modeling, spatial interaction, and spatio-temporal fusion blocks.
 - Spatial attention for critical traffic participants and temporal attention for key frames.
 - Two-stage training strategy for accident-aware pretraining and cross-view adaptation.
-- Reported paper result on TUM: F1-score 0.90, AUC 0.96, Recall 0.93.
+- Reported result in the manuscript: F1-score 0.90, AUC 0.96, Recall 0.93.
 
 ## Repository Structure
 
@@ -115,7 +116,7 @@ python profile_model.py \
 
 The paper uses:
 
-- TUM Traffic Accid3nD / traffic accident data for accident-aware learning.
+- TUM Traffic Accid3nD dataset for accident-aware learning.
 - VisDrone normal UAV traffic data for UAV-view distribution adaptation.
 - SOTAD surveillance-view accident data for cross-view generalization.
 
@@ -131,16 +132,15 @@ model.py -> train_stage1.py -> train_stage2.py -> evaluate.py
 
 <!-- ## Citation
 
-If this code helps your research, please cite the paper:
+If this code helps your research, please cite the paper once it is published.
 
 ```bibtex
-@article{attention_stgcn_uav_accident,
-  title = {Toward Embodied Traffic Intelligence: Attention Enhanced Spatio-Temporal Graph Learning for UAV Based Accident Detection},
-  author = {He, Yue and others},
-  journal = {IEEE Transactions on Intelligent Transportation Systems},
+@article{he2026embodiedtraffic,
+  title = {Toward Embodied Traffic Intelligence: Modeling the Evolution of Vehicle Interactions for UAV-Based Traffic Accident Detection},
+  author = {He, Yue and Zhang, Xiaodong and Li, Leixiao and Wan, Jianxiong},
+  journal = {Under review},
   year = {2026}
 }
-``` -->
 
 ## License
 
